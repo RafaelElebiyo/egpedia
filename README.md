@@ -1,6 +1,6 @@
 # EGPedia
 
-![EGPedia Logo](public/egpedia.png)
+![EGPedia Logo](egpediaweb/public/egpedia.png)
 
 **EGPedia** es una enciclopedia educativa y open source sobre **Guinea Ecuatorial**, creada con fines informativos y educativos. El proyecto permite consultar artículos sobre historia, economía, actualidad y empresas del país, de manera similar a Wikipedia, pero en versión básica.
 
